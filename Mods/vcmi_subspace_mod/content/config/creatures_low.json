@@ -1,0 +1,549 @@
+{
+  "slothAcolyte": {
+    "name": {
+      "singular": "安眠侍者",
+      "plural": "安眠侍者"
+    },
+    "faction": "subspace",
+    "level": 1,
+    "upgrades": [
+      "stasisDevotee"
+    ],
+    "cost": {
+      "gold": 55
+    },
+    "growth": 16,
+    "horde": 8,
+    "aiValue": 70,
+    "fightValue": 65,
+    "hitPoints": 6,
+    "attack": 4,
+    "defense": 5,
+    "damage": {
+      "min": 1,
+      "max": 2
+    },
+    "speed": 3,
+    "abilities": {
+      "slowAttack": {
+        "type": "SPELL_AFTER_ATTACK",
+        "subtype": "spell.slow",
+        "val": 20,
+        "addInfo": 0
+      }
+    },
+    "graphics": {
+      "animation": "astral/u00",
+      "iconSmall": "subspace/creatures/cr_t1_sloth_base_small.png",
+      "iconLarge": "subspace/creatures/cr_t1_sloth_base_large.png",
+      "map": "astral/u00map",
+      "timeBetweenFidgets": 1.0,
+      "animationTime": {
+        "walk": 1.14,
+        "attack": 1.0,
+        "idle": 10.0
+      },
+      "mapMask": [
+        "VV",
+        "VA"
+      ]
+    },
+    "sound": {
+      "attack": "MONKATTK.wav",
+      "defend": "MONKDFND.wav",
+      "killed": "MONKKILL.wav",
+      "move": "MONKMOVE.wav",
+      "shoot": "MONKSHOT.wav",
+      "wince": "MONKWNCE.wav"
+    },
+    "advMapAmount": {
+      "min": 8,
+      "max": 32
+    },
+    "special": false
+  },
+  "stasisDevotee": {
+    "name": {
+      "singular": "永眠圣徒",
+      "plural": "永眠圣徒"
+    },
+    "faction": "subspace",
+    "level": 1,
+    "cost": {
+      "gold": 75
+    },
+    "growth": 16,
+    "horde": 8,
+    "aiValue": 100,
+    "fightValue": 95,
+    "hitPoints": 8,
+    "attack": 5,
+    "defense": 6,
+    "damage": {
+      "min": 2,
+      "max": 3
+    },
+    "speed": 4,
+    "abilities": {
+      "slowAttack": {
+        "type": "SPELL_AFTER_ATTACK",
+        "subtype": "spell.slow",
+        "val": 25,
+        "addInfo": 1
+      },
+      "slowImmunity": {
+        "type": "SPELL_IMMUNITY",
+        "subtype": "spell.slow"
+      }
+    },
+    "graphics": {
+      "animation": "astral/u01",
+      "iconSmall": "subspace/creatures/cr_t1_sloth_upg_small.png",
+      "iconLarge": "subspace/creatures/cr_t1_sloth_upg_large.png",
+      "map": "astral/u01map",
+      "timeBetweenFidgets": 1.0,
+      "animationTime": {
+        "walk": 1.14,
+        "attack": 1.0,
+        "idle": 10.0
+      },
+      "mapMask": [
+        "VV",
+        "VA"
+      ]
+    },
+    "sound": {
+      "attack": "ZELTATTK.wav",
+      "defend": "ZELTDFND.wav",
+      "killed": "ZELTKILL.wav",
+      "move": "ZELTMOVE.wav",
+      "shoot": "ZELTSHOT.wav",
+      "wince": "ZELTWNCE.wav"
+    },
+    "advMapAmount": {
+      "min": 8,
+      "max": 32
+    },
+    "special": false
+  },
+  "envyMirrorMaiden": {
+    "name": {
+      "singular": "明镜淑女",
+      "plural": "明镜淑女"
+    },
+    "faction": "subspace",
+    "level": 2,
+    "upgrades": [
+      "radiantEnvy"
+    ],
+    "cost": {
+      "gold": 160
+    },
+    "growth": 9,
+    "aiValue": 210,
+    "fightValue": 200,
+    "hitPoints": 12,
+    "attack": 7,
+    "defense": 5,
+    "damage": {
+      "min": 3,
+      "max": 5
+    },
+    "speed": 5,
+    "shots": 12,
+    "abilities": {
+      "shooter": {
+        "type": "SHOOTER"
+      }
+    },
+    "graphics": {
+      "animation": "astral/u02",
+      "iconSmall": "subspace/creatures/cr_t2_envy_base_small.png",
+      "iconLarge": "subspace/creatures/cr_t2_envy_base_large.png",
+      "map": "astral/u02map",
+      "timeBetweenFidgets": 1.0,
+      "animationTime": {
+        "walk": 1.14,
+        "attack": 1.0,
+        "idle": 10.0
+      },
+      "missile": {
+        "projectile": "PLCBOWX.DEF",
+        "attackClimaxFrame": 5,
+        "offset": {
+          "upperX": 20,
+          "upperY": -30,
+          "middleX": 25,
+          "middleY": -15,
+          "lowerX": 20,
+          "lowerY": 0
+        },
+        "frameAngles": [
+          90,
+          80,
+          70,
+          60,
+          50,
+          40,
+          30,
+          20,
+          10,
+          0,
+          -10,
+          -20,
+          -30,
+          -40,
+          -50,
+          -60,
+          -70,
+          -80,
+          -90
+        ]
+      },
+      "mapMask": [
+        "VV",
+        "VA"
+      ]
+    },
+    "sound": {
+      "attack": "GELFATTK.wav",
+      "defend": "GELFDFND.wav",
+      "killed": "GELFKILL.wav",
+      "move": "GELFMOVE.wav",
+      "shoot": "GELFSHOT.wav",
+      "wince": "GELFWNCE.wav"
+    },
+    "advMapAmount": {
+      "min": 4,
+      "max": 18
+    },
+    "special": false
+  },
+  "radiantEnvy": {
+    "name": {
+      "singular": "皎月妒姬",
+      "plural": "皎月妒姬"
+    },
+    "faction": "subspace",
+    "level": 2,
+    "cost": {
+      "gold": 210
+    },
+    "growth": 9,
+    "aiValue": 295,
+    "fightValue": 285,
+    "hitPoints": 15,
+    "attack": 9,
+    "defense": 6,
+    "damage": {
+      "min": 4,
+      "max": 6
+    },
+    "speed": 6,
+    "shots": 24,
+    "abilities": {
+      "shooter": {
+        "type": "SHOOTER"
+      },
+      "noMeleePenalty": {
+        "type": "NO_MELEE_PENALTY"
+      },
+      "dispelHit": {
+        "type": "SPELL_AFTER_ATTACK",
+        "subtype": "spell.dispelHelpful",
+        "val": 25
+      }
+    },
+    "graphics": {
+      "animation": "astral/u03",
+      "iconSmall": "subspace/creatures/cr_t2_envy_upg_small.png",
+      "iconLarge": "subspace/creatures/cr_t2_envy_upg_large.png",
+      "map": "astral/u03map",
+      "timeBetweenFidgets": 1.0,
+      "animationTime": {
+        "walk": 1.14,
+        "attack": 1.0,
+        "idle": 10.0
+      },
+      "missile": {
+        "projectile": "PLCBOWX.DEF",
+        "attackClimaxFrame": 5,
+        "offset": {
+          "upperX": 20,
+          "upperY": -30,
+          "middleX": 25,
+          "middleY": -15,
+          "lowerX": 20,
+          "lowerY": 0
+        },
+        "frameAngles": [
+          90,
+          80,
+          70,
+          60,
+          50,
+          40,
+          30,
+          20,
+          10,
+          0,
+          -10,
+          -20,
+          -30,
+          -40,
+          -50,
+          -60,
+          -70,
+          -80,
+          -90
+        ]
+      },
+      "mapMask": [
+        "VV",
+        "VA"
+      ]
+    },
+    "sound": {
+      "attack": "HCRSATTK.wav",
+      "defend": "HCRSDFND.wav",
+      "killed": "HCRSKILL.wav",
+      "move": "HCRSMOVE.wav",
+      "shoot": "HCRSSHOT.wav",
+      "wince": "HCRSWNCE.wav"
+    },
+    "advMapAmount": {
+      "min": 4,
+      "max": 18
+    },
+    "special": false
+  },
+  "feastReveler": {
+    "name": {
+      "singular": "盛宴公子",
+      "plural": "盛宴公子"
+    },
+    "faction": "subspace",
+    "level": 3,
+    "upgrades": [
+      "lordOfAbundance"
+    ],
+    "cost": {
+      "gold": 280
+    },
+    "growth": 7,
+    "aiValue": 360,
+    "fightValue": 345,
+    "hitPoints": 32,
+    "attack": 8,
+    "defense": 8,
+    "damage": {
+      "min": 5,
+      "max": 7
+    },
+    "speed": 5,
+    "abilities": {
+      "chaliceDrain": {
+        "type": "LIFE_DRAIN",
+        "val": 30
+      }
+    },
+    "graphics": {
+      "animation": "astral/u04",
+      "iconSmall": "subspace/creatures/cr_t3_gluttony_base_small.png",
+      "iconLarge": "subspace/creatures/cr_t3_gluttony_base_large.png",
+      "map": "astral/u04map",
+      "timeBetweenFidgets": 1.0,
+      "animationTime": {
+        "walk": 1.14,
+        "attack": 1.0,
+        "idle": 10.0
+      },
+      "mapMask": [
+        "VV",
+        "VA"
+      ]
+    },
+    "sound": {
+      "attack": "VAMPATTK.wav",
+      "defend": "VAMPDFND.wav",
+      "killed": "VAMPKILL.wav",
+      "move": "VAMPMOVE.wav",
+      "wince": "VAMPWNCE.wav",
+      "startMoving": "VAMPEXT1.wav",
+      "endMoving": "VAMPEXT2.wav"
+    },
+    "advMapAmount": {
+      "min": 3,
+      "max": 14
+    },
+    "special": false
+  },
+  "lordOfAbundance": {
+    "name": {
+      "singular": "极乐飨主",
+      "plural": "极乐飨主"
+    },
+    "faction": "subspace",
+    "level": 3,
+    "cost": {
+      "gold": 360
+    },
+    "growth": 7,
+    "aiValue": 490,
+    "fightValue": 470,
+    "hitPoints": 40,
+    "attack": 10,
+    "defense": 10,
+    "damage": {
+      "min": 6,
+      "max": 9
+    },
+    "speed": 6,
+    "abilities": {
+      "endlessFeast": {
+        "type": "LIFE_DRAIN",
+        "val": 40
+      }
+    },
+    "graphics": {
+      "animation": "astral/u05",
+      "iconSmall": "subspace/creatures/cr_t3_gluttony_upg_small.png",
+      "iconLarge": "subspace/creatures/cr_t3_gluttony_upg_large.png",
+      "map": "astral/u05map",
+      "timeBetweenFidgets": 1.0,
+      "animationTime": {
+        "walk": 1.14,
+        "attack": 1.0,
+        "idle": 10.0
+      },
+      "mapMask": [
+        "VV",
+        "VA"
+      ]
+    },
+    "sound": {
+      "attack": "NOSFATTK.wav",
+      "defend": "NOSFDFND.wav",
+      "killed": "NOSFKILL.wav",
+      "move": "NOSFMOVE.wav",
+      "shoot": "NOSFSHOT.wav",
+      "wince": "NOSFWNCE.wav",
+      "startMoving": "NOSFEXT1.wav",
+      "endMoving": "NOSFEXT2.wav"
+    },
+    "advMapAmount": {
+      "min": 3,
+      "max": 14
+    },
+    "special": false
+  },
+  "gildedArbiter": {
+    "name": {
+      "singular": "镀金行商",
+      "plural": "镀金行商"
+    },
+    "faction": "subspace",
+    "level": 4,
+    "upgrades": [
+      "goldenAvarice"
+    ],
+    "cost": {
+      "gold": 450
+    },
+    "growth": 5,
+    "aiValue": 620,
+    "fightValue": 590,
+    "hitPoints": 40,
+    "attack": 12,
+    "defense": 9,
+    "damage": {
+      "min": 8,
+      "max": 11
+    },
+    "speed": 7,
+    "graphics": {
+      "animation": "astral/u06",
+      "iconSmall": "subspace/creatures/cr_t4_greed_base_small.png",
+      "iconLarge": "subspace/creatures/cr_t4_greed_base_large.png",
+      "map": "astral/u06map",
+      "timeBetweenFidgets": 1.0,
+      "animationTime": {
+        "walk": 1.14,
+        "attack": 1.0,
+        "idle": 10.0
+      },
+      "mapMask": [
+        "VV",
+        "VA"
+      ]
+    },
+    "sound": {
+      "attack": "CRUSATTK.wav",
+      "defend": "CRUSDFND.wav",
+      "killed": "CRUSKILL.wav",
+      "move": "CRUSMOVE.wav",
+      "wince": "CRUSWNCE.wav"
+    },
+    "advMapAmount": {
+      "min": 2,
+      "max": 10
+    },
+    "special": false
+  },
+  "goldenAvarice": {
+    "name": {
+      "singular": "黄金圣子",
+      "plural": "黄金圣子"
+    },
+    "faction": "subspace",
+    "level": 4,
+    "cost": {
+      "gold": 580
+    },
+    "growth": 5,
+    "aiValue": 860,
+    "fightValue": 820,
+    "hitPoints": 50,
+    "attack": 14,
+    "defense": 11,
+    "damage": {
+      "min": 9,
+      "max": 13
+    },
+    "speed": 9,
+    "abilities": {
+      "armorBreak": {
+        "type": "ENEMY_DEFENCE_REDUCTION",
+        "val": 30
+      }
+    },
+    "graphics": {
+      "animation": "astral/u07",
+      "iconSmall": "subspace/creatures/cr_t4_greed_upg_small.png",
+      "iconLarge": "subspace/creatures/cr_t4_greed_upg_large.png",
+      "map": "astral/u07map",
+      "timeBetweenFidgets": 1.0,
+      "animationTime": {
+        "walk": 1.14,
+        "attack": 1.0,
+        "idle": 10.0
+      },
+      "mapMask": [
+        "VV",
+        "VA"
+      ]
+    },
+    "sound": {
+      "attack": "CHMPATTK.wav",
+      "defend": "CHMPDFND.wav",
+      "killed": "CHMPKILL.wav",
+      "move": "CHMPMOVE.wav",
+      "wince": "CHMPWNCE.wav"
+    },
+    "advMapAmount": {
+      "min": 2,
+      "max": 10
+    },
+    "special": false
+  }
+}

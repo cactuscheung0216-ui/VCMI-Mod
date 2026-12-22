@@ -1,0 +1,24 @@
+{
+  "name": "The Subspace - Sanctum of Radiant Sins",
+  "description": "亚空间 9.2 · 星垒 | Blender 立体城防、三座箭塔、吊桥、破城与墙体损毁。VCMI 1.7.5",
+  "version": "9.2.0",
+  "author": "HRM3 Subspace Design",
+  "contact": "local-project",
+  "modType": "Town",
+  "compatibility": {
+    "min": "1.7.5"
+  },
+  "factions": [
+    "config/factions.json"
+  ],
+  "heroClasses": [
+    "config/heroClasses.json"
+  ],
+  "heroes": [
+    "config/heroes.json"
+  ],
+  "creatures": [
+    "config/creatures_low.json",
+    "config/creatures_high.json"
+  ]
+}

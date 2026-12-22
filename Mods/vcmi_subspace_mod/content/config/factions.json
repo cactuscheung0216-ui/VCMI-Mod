@@ -1,0 +1,1536 @@
+{
+  "subspace": {
+    "name": "亚空间",
+    "alignment": "evil",
+    "nativeTerrain": "subterra",
+    "creatureBackground": {
+      "120px": "astral/120px.png",
+      "130px": "astral/130px.png"
+    },
+    "town": {
+      "primaryResource": "mercury",
+      "mageGuild": 5,
+      "moatAbility": "castleMoat",
+      "guildSpellPositions": [
+        [
+          {
+            "x": 135,
+            "y": 452
+          },
+          {
+            "x": 250,
+            "y": 452
+          },
+          {
+            "x": 365,
+            "y": 452
+          },
+          {
+            "x": 480,
+            "y": 452
+          },
+          {
+            "x": 595,
+            "y": 452
+          },
+          {
+            "x": 700,
+            "y": 452
+          }
+        ],
+        [
+          {
+            "x": 192,
+            "y": 356
+          },
+          {
+            "x": 307,
+            "y": 356
+          },
+          {
+            "x": 422,
+            "y": 356
+          },
+          {
+            "x": 537,
+            "y": 356
+          },
+          {
+            "x": 648,
+            "y": 356
+          }
+        ],
+        [
+          {
+            "x": 250,
+            "y": 260
+          },
+          {
+            "x": 365,
+            "y": 260
+          },
+          {
+            "x": 480,
+            "y": 260
+          },
+          {
+            "x": 595,
+            "y": 260
+          }
+        ],
+        [
+          {
+            "x": 307,
+            "y": 164
+          },
+          {
+            "x": 422,
+            "y": 164
+          },
+          {
+            "x": 537,
+            "y": 164
+          }
+        ],
+        [
+          {
+            "x": 365,
+            "y": 68
+          },
+          {
+            "x": 480,
+            "y": 68
+          }
+        ]
+      ],
+      "guildWindowPosition": {
+        "x": 644,
+        "y": 54
+      },
+      "guildSpells": {
+        "haste": 10,
+        "slow": 10,
+        "bless": 8,
+        "curse": 8,
+        "blind": 10,
+        "dispel": 8,
+        "berserk": 10,
+        "hypnotize": 10,
+        "dimensionDoor": 10,
+        "fly": 8,
+        "townPortal": 8
+      },
+      "creatures": [
+        [
+          "slothAcolyte",
+          "stasisDevotee"
+        ],
+        [
+          "envyMirrorMaiden",
+          "radiantEnvy"
+        ],
+        [
+          "feastReveler",
+          "lordOfAbundance"
+        ],
+        [
+          "gildedArbiter",
+          "goldenAvarice"
+        ],
+        [
+          "lustCantatrice",
+          "seraphicTemptress"
+        ],
+        [
+          "wrathValkyrie",
+          "judgmentValkyrie"
+        ],
+        [
+          "morningstarVessel",
+          "sovereignOfPride"
+        ]
+      ],
+      "horde": [
+        0
+      ],
+      "buildings": {
+        "mageGuild1": {
+          "cost": {
+            "gold": 2000,
+            "wood": 5,
+            "ore": 5
+          },
+          "name": "1 级魔法行会",
+          "description": "让英雄学习最高 1 级的魔法。"
+        },
+        "mageGuild2": {
+          "upgrades": "mageGuild1",
+          "cost": {
+            "gold": 1000,
+            "wood": 5,
+            "ore": 5,
+            "mercury": 4,
+            "sulfur": 4,
+            "crystal": 4,
+            "gems": 4
+          },
+          "name": "2 级魔法行会",
+          "description": "让英雄学习最高 2 级的魔法。"
+        },
+        "mageGuild3": {
+          "upgrades": "mageGuild2",
+          "cost": {
+            "gold": 1000,
+            "wood": 5,
+            "ore": 5,
+            "mercury": 6,
+            "sulfur": 6,
+            "crystal": 6,
+            "gems": 6
+          },
+          "name": "3 级魔法行会",
+          "description": "让英雄学习最高 3 级的魔法。"
+        },
+        "mageGuild4": {
+          "upgrades": "mageGuild3",
+          "cost": {
+            "gold": 1000,
+            "wood": 5,
+            "ore": 5,
+            "mercury": 8,
+            "sulfur": 8,
+            "crystal": 8,
+            "gems": 8
+          },
+          "name": "4 级魔法行会",
+          "description": "让英雄学习最高 4 级的魔法。"
+        },
+        "mageGuild5": {
+          "upgrades": "mageGuild4",
+          "cost": {
+            "gold": 1000,
+            "wood": 5,
+            "ore": 5,
+            "mercury": 10,
+            "sulfur": 10,
+            "crystal": 10,
+            "gems": 10
+          },
+          "name": "5 级魔法行会",
+          "description": "让英雄学习最高 5 级的魔法。"
+        },
+        "tavern": {
+          "cost": {
+            "gold": 500,
+            "wood": 5
+          },
+          "name": "酒馆",
+          "description": "招募英雄，查看情报。"
+        },
+        "blacksmith": {
+          "cost": {
+            "gold": 1000,
+            "wood": 5
+          },
+          "warMachine": "ammoCart",
+          "name": "铁匠铺",
+          "description": "购买弹药车。"
+        },
+        "marketplace": {
+          "cost": {
+            "gold": 500,
+            "wood": 5
+          },
+          "name": "市场",
+          "description": "交换资源。"
+        },
+        "resourceSilo": {
+          "requires": [
+            "marketplace"
+          ],
+          "cost": {
+            "gold": 5000,
+            "ore": 5
+          },
+          "produce": {
+            "mercury": 1
+          },
+          "name": "资源仓库",
+          "description": "每天提供 1 单位水银。"
+        },
+        "fort": {
+          "cost": {
+            "gold": 5000,
+            "wood": 20,
+            "ore": 20
+          },
+          "name": "堡垒",
+          "description": "建造城墙，开启兵种建筑。"
+        },
+        "citadel": {
+          "upgrades": "fort",
+          "cost": {
+            "gold": 2500,
+            "ore": 5
+          },
+          "name": "大本营",
+          "description": "增加兵种产量，提供主箭塔和护城河。"
+        },
+        "castle": {
+          "upgrades": "citadel",
+          "cost": {
+            "gold": 5000,
+            "wood": 10,
+            "ore": 10
+          },
+          "name": "城堡",
+          "description": "再增加两座箭塔，提高兵种产量。"
+        },
+        "villageHall": {
+          "produce": {
+            "gold": 500
+          },
+          "name": "议事厅",
+          "description": "每天提供 500 金币。"
+        },
+        "townHall": {
+          "upgrades": "villageHall",
+          "requires": [
+            "tavern"
+          ],
+          "cost": {
+            "gold": 2500
+          },
+          "produce": {
+            "gold": 1000
+          },
+          "name": "内政厅",
+          "description": "每天提供 1000 金币。"
+        },
+        "cityHall": {
+          "upgrades": "townHall",
+          "requires": [
+            "allOf",
+            [
+              "mageGuild1"
+            ],
+            [
+              "marketplace"
+            ],
+            [
+              "blacksmith"
+            ]
+          ],
+          "cost": {
+            "gold": 5000
+          },
+          "produce": {
+            "gold": 2000
+          },
+          "name": "市政厅",
+          "description": "每天提供 2000 金币。"
+        },
+        "capitol": {
+          "upgrades": "cityHall",
+          "requires": [
+            "castle"
+          ],
+          "cost": {
+            "gold": 10000
+          },
+          "produce": {
+            "gold": 4000
+          },
+          "name": "国会",
+          "description": "每天提供 4000 金币。"
+        },
+        "horde1": {
+          "name": "安眠钟楼",
+          "requires": [
+            "dwellingLvl1"
+          ],
+          "cost": {
+            "gold": 1000,
+            "wood": 5,
+            "ore": 5
+          },
+          "description": "每周增加安眠侍者的产量。"
+        },
+        "special1": {
+          "name": "黄金赎罪所",
+          "requires": [
+            "allOf",
+            [
+              "marketplace"
+            ],
+            [
+              "dwellingLvl4"
+            ]
+          ],
+          "cost": {
+            "gold": 2500,
+            "wood": 5,
+            "ore": 5
+          },
+          "produce": {
+            "gold": 500
+          },
+          "marketModes": [
+            "resource-artifact",
+            "artifact-resource"
+          ],
+          "description": "每天额外提供 500 金币，并开启宝物交易市场。"
+        },
+        "grail": {
+          "name": "永耀晨星方尖碑",
+          "produce": {
+            "gold": 5000
+          },
+          "bonuses": [
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "primarySkill.spellpower",
+              "val": 3
+            },
+            {
+              "type": "PRIMARY_SKILL",
+              "subtype": "primarySkill.knowledge",
+              "val": 3
+            },
+            {
+              "type": "COMBAT_MANA_BONUS",
+              "val": 100
+            },
+            {
+              "type": "MORALE",
+              "val": 2
+            }
+          ],
+          "description": "每天额外提供 5000 金币，守城英雄魔力/知识 +3、法力 +100、士气 +2。"
+        },
+        "dwellingLvl1": {
+          "name": "安眠圣泉",
+          "requires": [
+            "fort"
+          ],
+          "cost": {
+            "gold": 400,
+            "wood": 5,
+            "ore": 5
+          },
+          "description": "可招募安眠侍者。"
+        },
+        "dwellingUpLvl1": {
+          "name": "永眠圣堂",
+          "upgrades": "dwellingLvl1",
+          "cost": {
+            "gold": 1000,
+            "ore": 5
+          },
+          "description": "可招募永眠圣徒。"
+        },
+        "dwellingLvl2": {
+          "name": "明镜圣廊",
+          "requires": [
+            "dwellingLvl1"
+          ],
+          "cost": {
+            "gold": 1000,
+            "wood": 5,
+            "ore": 5
+          },
+          "description": "可招募明镜淑女。"
+        },
+        "dwellingUpLvl2": {
+          "name": "皎月镜宫",
+          "upgrades": "dwellingLvl2",
+          "requires": [
+            "mageGuild1"
+          ],
+          "cost": {
+            "gold": 1500,
+            "ore": 5,
+            "mercury": 2
+          },
+          "description": "可招募皎月妒姬。"
+        },
+        "dwellingLvl3": {
+          "name": "丰饶华宴厅",
+          "requires": [
+            "dwellingLvl1"
+          ],
+          "cost": {
+            "gold": 1500,
+            "wood": 5,
+            "ore": 10
+          },
+          "description": "可招募盛宴公子。"
+        },
+        "dwellingUpLvl3": {
+          "name": "极乐圣杯殿",
+          "upgrades": "dwellingLvl3",
+          "cost": {
+            "gold": 2000,
+            "ore": 5,
+            "sulfur": 2
+          },
+          "description": "可招募极乐飨主。"
+        },
+        "dwellingLvl4": {
+          "name": "黄金圣库",
+          "requires": [
+            "allOf",
+            [
+              "dwellingLvl2"
+            ],
+            [
+              "marketplace"
+            ]
+          ],
+          "cost": {
+            "gold": 2500,
+            "wood": 5,
+            "ore": 5,
+            "crystal": 2,
+            "gems": 2
+          },
+          "description": "可招募镀金行商。"
+        },
+        "dwellingUpLvl4": {
+          "name": "冠冕宝殿",
+          "upgrades": "dwellingLvl4",
+          "cost": {
+            "gold": 3000,
+            "ore": 5,
+            "crystal": 3,
+            "gems": 3
+          },
+          "description": "可招募黄金圣子。"
+        },
+        "dwellingLvl5": {
+          "name": "绯光圣帷",
+          "requires": [
+            "allOf",
+            [
+              "dwellingLvl3"
+            ],
+            [
+              "mageGuild1"
+            ]
+          ],
+          "cost": {
+            "gold": 4000,
+            "wood": 5,
+            "ore": 5,
+            "mercury": 4,
+            "gems": 4
+          },
+          "description": "可招募圣咏恋女。"
+        },
+        "dwellingUpLvl5": {
+          "name": "圣咏玫瑰园",
+          "upgrades": "dwellingLvl5",
+          "requires": [
+            "mageGuild2"
+          ],
+          "cost": {
+            "gold": 4000,
+            "mercury": 5,
+            "gems": 5
+          },
+          "description": "可招募绯光圣女。"
+        },
+        "dwellingLvl6": {
+          "name": "炽焰裁决殿",
+          "requires": [
+            "allOf",
+            [
+              "dwellingLvl3"
+            ],
+            [
+              "blacksmith"
+            ]
+          ],
+          "cost": {
+            "gold": 7000,
+            "wood": 10,
+            "ore": 10,
+            "sulfur": 8
+          },
+          "description": "可招募炽焰女武神。"
+        },
+        "dwellingUpLvl6": {
+          "name": "天火圣坛",
+          "upgrades": "dwellingLvl6",
+          "cost": {
+            "gold": 6000,
+            "wood": 5,
+            "ore": 5,
+            "sulfur": 10
+          },
+          "description": "可招募圣裁炎姬。"
+        },
+        "dwellingLvl7": {
+          "name": "晨星光阶",
+          "requires": [
+            "allOf",
+            [
+              "dwellingLvl5"
+            ],
+            [
+              "dwellingLvl6"
+            ]
+          ],
+          "cost": {
+            "gold": 15000,
+            "wood": 10,
+            "ore": 10,
+            "mercury": 15,
+            "sulfur": 5,
+            "gems": 5
+          },
+          "description": "可招募晨星圣女。"
+        },
+        "dwellingUpLvl7": {
+          "name": "至高晨星王座",
+          "upgrades": "dwellingLvl7",
+          "requires": [
+            "mageGuild3"
+          ],
+          "cost": {
+            "gold": 15000,
+            "wood": 10,
+            "ore": 10,
+            "mercury": 20,
+            "sulfur": 5,
+            "gems": 5
+          },
+          "description": "可招募晨星女皇。"
+        },
+        "special2": {
+          "name": "星辉虹吸塔",
+          "requires": [
+            "mageGuild1"
+          ],
+          "cost": {
+            "gold": 1500,
+            "ore": 5,
+            "mercury": 5
+          },
+          "configuration": {
+            "resetParameters": {
+              "period": 7,
+              "visitors": true
+            },
+            "visitMode": "hero",
+            "rewards": [
+              {
+                "limiter": {
+                  "noneOf": [
+                    {
+                      "manaPercentage": 200
+                    }
+                  ]
+                },
+                "message": "@core.genrltxt.579",
+                "manaPercentage": 200
+              }
+            ]
+          },
+          "description": "每周可使到访英雄的魔法值加倍。"
+        },
+        "special4": {
+          "name": "启示转化祭坛",
+          "requires": [
+            "allOf",
+            [
+              "dwellingLvl3"
+            ],
+            [
+              "marketplace"
+            ]
+          ],
+          "cost": {
+            "gold": 2000,
+            "wood": 5,
+            "ore": 5,
+            "mercury": 2
+          },
+          "marketModes": [
+            "creature-resource"
+          ],
+          "description": "启示献祭祭坛：可将部队中的生物献祭转化为金币与珍稀资源。"
+        },
+        "special3": {
+          "name": "光耀折跃门",
+          "requires": [
+            "allOf",
+            [
+              "citadel"
+            ],
+            [
+              "mageGuild2"
+            ]
+          ],
+          "cost": {
+            "gold": 4000,
+            "wood": 10,
+            "ore": 10,
+            "mercury": 5
+          },
+          "type": "castleGate",
+          "description": "在拥有折跃门的同族城镇之间传送。"
+        }
+      },
+      "townBackground": "astral/town/city.png",
+      "guildBackground": "subspace/town/guild_bg.png",
+      "musicTheme": [
+        "music/TowerTown"
+      ],
+      "guildWindow": [
+        "astral/town/guild1.png",
+        "astral/town/guild2.png",
+        "astral/town/guild3.png",
+        "astral/town/guild4.png",
+        "astral/town/guild5.png"
+      ],
+      "buildingsIcons": "astral/hall",
+      "hallBackground": "TPTHBKIN.BMP",
+      "mapObject": {
+        "templates": {
+          "village": {
+            "animation": "astral/mapvillage",
+            "mask": [
+              "VVVVVV",
+              "VVVVVV",
+              "VVVVVV",
+              "VVBBBV",
+              "VBBBBB",
+              "VBBABB"
+            ],
+            "visitableFrom": [
+              "---",
+              "+-+",
+              "+++"
+            ]
+          },
+          "fort": {
+            "animation": "astral/mapfort",
+            "mask": [
+              "VVVVVV",
+              "VVVVVV",
+              "VVVVVV",
+              "VVBBBV",
+              "VBBBBB",
+              "VBBABB"
+            ],
+            "visitableFrom": [
+              "---",
+              "+-+",
+              "+++"
+            ]
+          },
+          "citadel": {
+            "animation": "astral/mapcitadel",
+            "mask": [
+              "VVVVVV",
+              "VVVVVV",
+              "VVVVVV",
+              "VVBBBV",
+              "VBBBBB",
+              "VBBABB"
+            ],
+            "visitableFrom": [
+              "---",
+              "+-+",
+              "+++"
+            ]
+          },
+          "castle": {
+            "animation": "astral/mapcastle",
+            "mask": [
+              "VVVVVV",
+              "VVVVVV",
+              "VVVVVV",
+              "VVBBBV",
+              "VBBBBB",
+              "VBBABB"
+            ],
+            "visitableFrom": [
+              "---",
+              "+-+",
+              "+++"
+            ]
+          },
+          "capitol": {
+            "animation": "astral/mapcapitol",
+            "mask": [
+              "VVVVVV",
+              "VVVVVV",
+              "VVVVVV",
+              "VVBBBV",
+              "VBBBBB",
+              "VBBABB"
+            ],
+            "visitableFrom": [
+              "---",
+              "+-+",
+              "+++"
+            ]
+          }
+        }
+      },
+      "siege": {
+        "shooter": "radiantEnvy",
+        "imagePrefix": "astral/AX",
+        "gate": {
+          "arch": {
+            "x": 461,
+            "y": 153
+          },
+          "gate": {
+            "x": 394,
+            "y": 240
+          }
+        },
+        "moat": {
+          "bank": {
+            "x": 412,
+            "y": 63
+          },
+          "moat": {
+            "x": 412,
+            "y": 36
+          }
+        },
+        "static": {
+          "background": {
+            "x": 595,
+            "y": 13
+          },
+          "bottom": {
+            "x": 517,
+            "y": 347
+          },
+          "top": {
+            "x": 497,
+            "y": 124
+          }
+        },
+        "towers": {
+          "bottom": {
+            "battlement": {
+              "x": 567,
+              "y": 447
+            },
+            "creature": {
+              "x": 355,
+              "y": 226
+            },
+            "tower": {
+              "x": 566,
+              "y": 428
+            }
+          },
+          "keep": {
+            "battlement": {
+              "x": 720,
+              "y": 213
+            },
+            "creature": {
+              "x": 507,
+              "y": -9
+            },
+            "tower": {
+              "x": 717,
+              "y": 194
+            }
+          },
+          "top": {
+            "battlement": {
+              "x": 567,
+              "y": 91
+            },
+            "creature": {
+              "x": 355,
+              "y": -130
+            },
+            "tower": {
+              "x": 566,
+              "y": 72
+            }
+          }
+        },
+        "walls": {
+          "bottom": {
+            "x": 541,
+            "y": 396
+          },
+          "bottomMid": {
+            "x": 495,
+            "y": 277
+          },
+          "upper": {
+            "x": 513,
+            "y": 98
+          },
+          "upperMid": {
+            "x": 481,
+            "y": 146
+          }
+        },
+        "towerIconSmall": "subspace/creatures/cr_t2_envy_upg_small.png",
+        "towerIconLarge": "subspace/creatures/cr_t2_envy_upg_large.png"
+      },
+      "hallSlots": [
+        [
+          [
+            "villageHall",
+            "townHall",
+            "cityHall",
+            "capitol"
+          ],
+          [
+            "fort",
+            "citadel",
+            "castle"
+          ],
+          [
+            "tavern"
+          ],
+          [
+            "blacksmith"
+          ]
+        ],
+        [
+          [
+            "marketplace",
+            "resourceSilo"
+          ],
+          [
+            "mageGuild1",
+            "mageGuild2",
+            "mageGuild3",
+            "mageGuild4",
+            "mageGuild5"
+          ],
+          [
+            "special4"
+          ],
+          [
+            "special2"
+          ]
+        ],
+        [
+          [
+            "special3"
+          ],
+          [
+            "horde1"
+          ],
+          [
+            "special1"
+          ]
+        ],
+        [
+          [
+            "dwellingLvl1",
+            "dwellingUpLvl1"
+          ],
+          [
+            "dwellingLvl2",
+            "dwellingUpLvl2"
+          ],
+          [
+            "dwellingLvl3",
+            "dwellingUpLvl3"
+          ],
+          [
+            "dwellingLvl4",
+            "dwellingUpLvl4"
+          ]
+        ],
+        [
+          [
+            "dwellingLvl5",
+            "dwellingUpLvl5"
+          ],
+          [
+            "dwellingLvl6",
+            "dwellingUpLvl6"
+          ],
+          [
+            "dwellingLvl7",
+            "dwellingUpLvl7"
+          ]
+        ]
+      ],
+      "structures": {
+        "grail": {
+          "animation": "astral/b26",
+          "x": 351,
+          "y": 14,
+          "z": 135,
+          "border": "astral/town/b26edge.png",
+          "area": "astral/town/b26area.png"
+        },
+        "villageHall": {
+          "animation": "astral/b10",
+          "x": 199,
+          "y": 53,
+          "z": 140,
+          "border": "astral/town/b10edge.png",
+          "area": "astral/town/b10area.png"
+        },
+        "townHall": {
+          "animation": "astral/b11",
+          "x": 195,
+          "y": 37,
+          "z": 140,
+          "border": "astral/town/b11edge.png",
+          "area": "astral/town/b11area.png"
+        },
+        "cityHall": {
+          "animation": "astral/b12",
+          "x": 189,
+          "y": 21,
+          "z": 140,
+          "border": "astral/town/b12edge.png",
+          "area": "astral/town/b12area.png"
+        },
+        "capitol": {
+          "animation": "astral/b13",
+          "x": 183,
+          "y": 5,
+          "z": 140,
+          "border": "astral/town/b13edge.png",
+          "area": "astral/town/b13area.png"
+        },
+        "mageGuild1": {
+          "animation": "astral/b0",
+          "x": 718,
+          "y": 70,
+          "z": 142,
+          "border": "astral/town/b0edge.png",
+          "area": "astral/town/b0area.png"
+        },
+        "mageGuild2": {
+          "animation": "astral/b1",
+          "x": 716,
+          "y": 53,
+          "z": 142,
+          "border": "astral/town/b1edge.png",
+          "area": "astral/town/b1area.png"
+        },
+        "mageGuild3": {
+          "animation": "astral/b2",
+          "x": 714,
+          "y": 36,
+          "z": 142,
+          "border": "astral/town/b2edge.png",
+          "area": "astral/town/b2area.png"
+        },
+        "mageGuild4": {
+          "animation": "astral/b3",
+          "x": 711,
+          "y": 19,
+          "z": 142,
+          "border": "astral/town/b3edge.png",
+          "area": "astral/town/b3area.png"
+        },
+        "mageGuild5": {
+          "animation": "astral/b4",
+          "x": 707,
+          "y": 2,
+          "z": 142,
+          "border": "astral/town/b4edge.png",
+          "area": "astral/town/b4area.png"
+        },
+        "dwellingLvl7": {
+          "animation": "astral/b36",
+          "x": 488,
+          "y": 25,
+          "z": 147,
+          "border": "astral/town/b36edge.png",
+          "area": "astral/town/b36area.png"
+        },
+        "dwellingUpLvl7": {
+          "animation": "astral/b43",
+          "x": 490,
+          "y": 5,
+          "z": 147,
+          "border": "astral/town/b43edge.png",
+          "area": "astral/town/b43area.png"
+        },
+        "horde1": {
+          "animation": "astral/b18",
+          "x": 8,
+          "y": 66,
+          "z": 148,
+          "border": "astral/town/b18edge.png",
+          "area": "astral/town/b18area.png"
+        },
+        "dwellingLvl6": {
+          "animation": "astral/b35",
+          "x": 622,
+          "y": 67,
+          "z": 152,
+          "border": "astral/town/b35edge.png",
+          "area": "astral/town/b35area.png"
+        },
+        "dwellingUpLvl6": {
+          "animation": "astral/b42",
+          "x": 618,
+          "y": 52,
+          "z": 152,
+          "border": "astral/town/b42edge.png",
+          "area": "astral/town/b42area.png"
+        },
+        "dwellingLvl3": {
+          "animation": "astral/b32",
+          "x": 57,
+          "y": 93,
+          "z": 165,
+          "border": "astral/town/b32edge.png",
+          "area": "astral/town/b32area.png"
+        },
+        "dwellingUpLvl3": {
+          "animation": "astral/b39",
+          "x": 52,
+          "y": 78,
+          "z": 165,
+          "border": "astral/town/b39edge.png",
+          "area": "astral/town/b39area.png"
+        },
+        "special1": {
+          "animation": "astral/b17",
+          "x": 271,
+          "y": 85,
+          "z": 167,
+          "border": "astral/town/b17edge.png",
+          "area": "astral/town/b17area.png"
+        },
+        "special2": {
+          "animation": "astral/b21",
+          "x": 441,
+          "y": 107,
+          "z": 169,
+          "border": "astral/town/b21edge.png",
+          "area": "astral/town/b21area.png"
+        },
+        "dwellingLvl5": {
+          "animation": "astral/b34",
+          "x": 679,
+          "y": 126,
+          "z": 232,
+          "border": "astral/town/b34edge.png",
+          "area": "astral/town/b34area.png"
+        },
+        "dwellingUpLvl5": {
+          "animation": "astral/b41",
+          "x": 682,
+          "y": 111,
+          "z": 232,
+          "border": "astral/town/b41edge.png",
+          "area": "astral/town/b41area.png"
+        },
+        "dwellingLvl1": {
+          "animation": "astral/b30",
+          "x": 23,
+          "y": 167,
+          "z": 233,
+          "border": "astral/town/b30edge.png",
+          "area": "astral/town/b30area.png"
+        },
+        "dwellingUpLvl1": {
+          "animation": "astral/b37",
+          "x": 19,
+          "y": 152,
+          "z": 233,
+          "border": "astral/town/b37edge.png",
+          "area": "astral/town/b37area.png"
+        },
+        "dwellingLvl2": {
+          "animation": "astral/b31",
+          "x": 131,
+          "y": 145,
+          "z": 236,
+          "border": "astral/town/b31edge.png",
+          "area": "astral/town/b31area.png"
+        },
+        "dwellingUpLvl2": {
+          "animation": "astral/b38",
+          "x": 126,
+          "y": 130,
+          "z": 236,
+          "border": "astral/town/b38edge.png",
+          "area": "astral/town/b38area.png"
+        },
+        "dwellingLvl4": {
+          "animation": "astral/b33",
+          "x": 566,
+          "y": 144,
+          "z": 236,
+          "border": "astral/town/b33edge.png",
+          "area": "astral/town/b33area.png"
+        },
+        "dwellingUpLvl4": {
+          "animation": "astral/b40",
+          "x": 568,
+          "y": 129,
+          "z": 236,
+          "border": "astral/town/b40edge.png",
+          "area": "astral/town/b40area.png"
+        },
+        "blacksmith": {
+          "animation": "astral/b16",
+          "x": 499,
+          "y": 207,
+          "z": 285,
+          "border": "astral/town/b16edge.png",
+          "area": "astral/town/b16area.png"
+        },
+        "tavern": {
+          "animation": "astral/b5",
+          "x": 220,
+          "y": 212,
+          "z": 289,
+          "border": "astral/town/b5edge.png",
+          "area": "astral/town/b5area.png"
+        },
+        "marketplace": {
+          "animation": "astral/b14",
+          "x": 115,
+          "y": 232,
+          "z": 299,
+          "border": "astral/town/b14edge.png",
+          "area": "astral/town/b14area.png"
+        },
+        "resourceSilo": {
+          "animation": "astral/b15",
+          "x": 602,
+          "y": 220,
+          "z": 301,
+          "border": "astral/town/b15edge.png",
+          "area": "astral/town/b15area.png"
+        },
+        "special4": {
+          "animation": "astral/b23",
+          "x": 28,
+          "y": 236,
+          "z": 315,
+          "border": "astral/town/b23edge.png",
+          "area": "astral/town/b23area.png"
+        },
+        "special3": {
+          "animation": "astral/b22",
+          "x": 669,
+          "y": 238,
+          "z": 321,
+          "border": "astral/town/b22edge.png",
+          "area": "astral/town/b22area.png"
+        },
+        "fort": {
+          "animation": "astral/b7",
+          "x": 334,
+          "y": 241,
+          "z": 353,
+          "border": "astral/town/b7edge.png",
+          "area": "astral/town/b7area.png"
+        },
+        "citadel": {
+          "animation": "astral/b8",
+          "x": 332,
+          "y": 221,
+          "z": 353,
+          "border": "astral/town/b8edge.png",
+          "area": "astral/town/b8area.png"
+        },
+        "castle": {
+          "animation": "astral/b9",
+          "x": 323,
+          "y": 201,
+          "z": 353,
+          "border": "astral/town/b9edge.png",
+          "area": "astral/town/b9area.png"
+        }
+      },
+      "defaultTavern": 5,
+      "tavernVideo": "TAVERN.BIK",
+      "names": [
+        "光耀原罪圣殿",
+        "辉光之城",
+        "晨星圣域",
+        "永夜王庭"
+      ],
+      "icons": {
+        "village": {
+          "normal": {
+            "small": "astral/town/villagenormalsmall.png",
+            "large": "astral/town/villagenormallarge.png"
+          },
+          "built": {
+            "small": "astral/town/villagebuiltsmall.png",
+            "large": "astral/town/villagebuiltlarge.png"
+          }
+        },
+        "fort": {
+          "normal": {
+            "small": "astral/town/castlenormalsmall.png",
+            "large": "astral/town/castlenormallarge.png"
+          },
+          "built": {
+            "small": "astral/town/castlebuiltsmall.png",
+            "large": "astral/town/castlebuiltlarge.png"
+          }
+        }
+      }
+    },
+    "boat": "boatCastle",
+    "puzzleMap": {
+      "prefix": "PUZINF",
+      "pieces": [
+        {
+          "x": 7,
+          "y": 8,
+          "index": 30
+        },
+        {
+          "x": 7,
+          "y": 16,
+          "index": 2
+        },
+        {
+          "x": 7,
+          "y": 95,
+          "index": 12
+        },
+        {
+          "x": 7,
+          "y": 271,
+          "index": 27
+        },
+        {
+          "x": 7,
+          "y": 308,
+          "index": 8
+        },
+        {
+          "x": 7,
+          "y": 464,
+          "index": 1
+        },
+        {
+          "x": 16,
+          "y": 164,
+          "index": 26
+        },
+        {
+          "x": 41,
+          "y": 378,
+          "index": 39
+        },
+        {
+          "x": 50,
+          "y": 471,
+          "index": 13
+        },
+        {
+          "x": 51,
+          "y": 101,
+          "index": 17
+        },
+        {
+          "x": 80,
+          "y": 260,
+          "index": 35
+        },
+        {
+          "x": 81,
+          "y": 48,
+          "index": 4
+        },
+        {
+          "x": 91,
+          "y": 143,
+          "index": 47
+        },
+        {
+          "x": 115,
+          "y": 8,
+          "index": 25
+        },
+        {
+          "x": 141,
+          "y": 360,
+          "index": 28
+        },
+        {
+          "x": 153,
+          "y": 269,
+          "index": 41
+        },
+        {
+          "x": 164,
+          "y": 55,
+          "index": 44
+        },
+        {
+          "x": 173,
+          "y": 101,
+          "index": 36
+        },
+        {
+          "x": 173,
+          "y": 492,
+          "index": 6
+        },
+        {
+          "x": 187,
+          "y": 160,
+          "index": 48
+        },
+        {
+          "x": 194,
+          "y": 388,
+          "index": 19
+        },
+        {
+          "x": 200,
+          "y": 373,
+          "index": 20
+        },
+        {
+          "x": 204,
+          "y": 282,
+          "index": 45
+        },
+        {
+          "x": 239,
+          "y": 469,
+          "index": 11
+        },
+        {
+          "x": 240,
+          "y": 8,
+          "index": 32
+        },
+        {
+          "x": 271,
+          "y": 163,
+          "index": 43
+        },
+        {
+          "x": 276,
+          "y": 255,
+          "index": 46
+        },
+        {
+          "x": 296,
+          "y": 428,
+          "index": 3
+        },
+        {
+          "x": 297,
+          "y": 281,
+          "index": 16
+        },
+        {
+          "x": 306,
+          "y": 8,
+          "index": 10
+        },
+        {
+          "x": 317,
+          "y": 17,
+          "index": 15
+        },
+        {
+          "x": 327,
+          "y": 84,
+          "index": 29
+        },
+        {
+          "x": 348,
+          "y": 142,
+          "index": 40
+        },
+        {
+          "x": 348,
+          "y": 342,
+          "index": 21
+        },
+        {
+          "x": 370,
+          "y": 405,
+          "index": 22
+        },
+        {
+          "x": 401,
+          "y": 103,
+          "index": 18
+        },
+        {
+          "x": 407,
+          "y": 40,
+          "index": 31
+        },
+        {
+          "x": 421,
+          "y": 508,
+          "index": 7
+        },
+        {
+          "x": 453,
+          "y": 215,
+          "index": 33
+        },
+        {
+          "x": 455,
+          "y": 377,
+          "index": 34
+        },
+        {
+          "x": 460,
+          "y": 170,
+          "index": 38
+        },
+        {
+          "x": 475,
+          "y": 319,
+          "index": 42
+        },
+        {
+          "x": 488,
+          "y": 412,
+          "index": 37
+        },
+        {
+          "x": 504,
+          "y": 8,
+          "index": 24
+        },
+        {
+          "x": 515,
+          "y": 67,
+          "index": 5
+        },
+        {
+          "x": 517,
+          "y": 211,
+          "index": 14
+        },
+        {
+          "x": 532,
+          "y": 305,
+          "index": 23
+        },
+        {
+          "x": 556,
+          "y": 335,
+          "index": 9
+        }
+      ]
+    }
+  }
+}

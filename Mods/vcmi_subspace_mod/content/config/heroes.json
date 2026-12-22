@@ -1,0 +1,433 @@
+{
+  "witchSloth": {
+    "class": "sinWitch",
+    "female": true,
+    "texts": {
+      "name": "怠惰魔女 · 塞琳娜",
+      "specialty": {
+        "name": "怠惰统御",
+        "description": "麾下 1 阶怠惰单位速度 +1，攻防随等级按 1 阶兵种特长成长。",
+        "tooltip": "怠惰统御"
+      },
+      "biography": "怠惰魔女 · 塞琳娜，光耀原罪圣殿的原罪魔女。"
+    },
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "earthMagic",
+        "level": "basic"
+      }
+    ],
+    "spellbook": [
+      "slow"
+    ],
+    "army": [
+      {
+        "min": 18,
+        "max": 25,
+        "creature": "slothAcolyte"
+      },
+      {
+        "min": 4,
+        "max": 6,
+        "creature": "envyMirrorMaiden"
+      }
+    ],
+    "specialty": {
+      "creature": "slothAcolyte"
+    },
+    "images": {
+      "large": "subspace/heroes/hero_witch_sloth_large.png",
+      "small": "subspace/heroes/hero_witch_sloth_small.png",
+      "specialtySmall": "subspace/creatures/cr_t1_sloth_base_small.png",
+      "specialtyLarge": "subspace/creatures/cr_t1_sloth_base_large.png"
+    },
+    "battleImage": "astral/h00"
+  },
+  "witchEnvy": {
+    "class": "sinWitch",
+    "female": true,
+    "texts": {
+      "name": "嫉妒魔女 · 米拉贝尔",
+      "specialty": {
+        "name": "嫉妒统御",
+        "description": "麾下 2 阶嫉妒单位速度 +1，攻防随等级按 2 阶兵种特长成长。",
+        "tooltip": "嫉妒统御"
+      },
+      "biography": "嫉妒魔女 · 米拉贝尔，光耀原罪圣殿的原罪魔女。"
+    },
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "archery",
+        "level": "basic"
+      }
+    ],
+    "spellbook": [
+      "bless"
+    ],
+    "army": [
+      {
+        "min": 10,
+        "max": 15,
+        "creature": "slothAcolyte"
+      },
+      {
+        "min": 6,
+        "max": 9,
+        "creature": "envyMirrorMaiden"
+      }
+    ],
+    "specialty": {
+      "creature": "envyMirrorMaiden"
+    },
+    "images": {
+      "large": "subspace/heroes/hero_witch_envy_large.png",
+      "small": "subspace/heroes/hero_witch_envy_small.png",
+      "specialtySmall": "subspace/creatures/cr_t2_envy_base_small.png",
+      "specialtyLarge": "subspace/creatures/cr_t2_envy_base_large.png"
+    },
+    "battleImage": "astral/h01"
+  },
+  "witchGluttony": {
+    "class": "sinWitch",
+    "female": true,
+    "texts": {
+      "name": "暴食魔女 · 芙蕾雅",
+      "specialty": {
+        "name": "暴食统御",
+        "description": "麾下 3 阶暴食单位速度 +1，攻防随等级按 3 阶兵种特长成长。",
+        "tooltip": "暴食统御"
+      },
+      "biography": "暴食魔女 · 芙蕾雅，光耀原罪圣殿的原罪魔女。"
+    },
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "armorer",
+        "level": "basic"
+      }
+    ],
+    "spellbook": [
+      "stoneSkin"
+    ],
+    "army": [
+      {
+        "min": 10,
+        "max": 14,
+        "creature": "slothAcolyte"
+      },
+      {
+        "min": 3,
+        "max": 5,
+        "creature": "feastReveler"
+      }
+    ],
+    "specialty": {
+      "creature": "feastReveler"
+    },
+    "images": {
+      "large": "subspace/heroes/hero_witch_gluttony_large.png",
+      "small": "subspace/heroes/hero_witch_gluttony_small.png",
+      "specialtySmall": "subspace/creatures/cr_t3_gluttony_base_small.png",
+      "specialtyLarge": "subspace/creatures/cr_t3_gluttony_base_large.png"
+    },
+    "battleImage": "astral/h02"
+  },
+  "witchGreed": {
+    "class": "sinWitch",
+    "female": true,
+    "texts": {
+      "name": "贪婪魔女 · 奥蕾莉亚",
+      "specialty": {
+        "name": "贪婪统御",
+        "description": "麾下 4 阶贪婪单位速度 +1，攻防随等级按 4 阶兵种特长成长。",
+        "tooltip": "贪婪统御"
+      },
+      "biography": "贪婪魔女 · 奥蕾莉亚，光耀原罪圣殿的原罪魔女。"
+    },
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "estates",
+        "level": "basic"
+      }
+    ],
+    "spellbook": [
+      "haste"
+    ],
+    "army": [
+      {
+        "min": 10,
+        "max": 14,
+        "creature": "slothAcolyte"
+      },
+      {
+        "min": 2,
+        "max": 3,
+        "creature": "gildedArbiter"
+      }
+    ],
+    "specialty": {
+      "creature": "gildedArbiter"
+    },
+    "images": {
+      "large": "subspace/heroes/hero_witch_greed_large.png",
+      "small": "subspace/heroes/hero_witch_greed_small.png",
+      "specialtySmall": "subspace/creatures/cr_t4_greed_base_small.png",
+      "specialtyLarge": "subspace/creatures/cr_t4_greed_base_large.png"
+    },
+    "battleImage": "astral/h03"
+  },
+  "witchLust": {
+    "class": "sinWitch",
+    "female": true,
+    "texts": {
+      "name": "色欲魔女 · 莉莉丝",
+      "specialty": {
+        "name": "色欲统御",
+        "description": "麾下 5 阶色欲单位速度 +1，攻防随等级按 5 阶兵种特长成长。",
+        "tooltip": "色欲统御"
+      },
+      "biography": "色欲魔女 · 莉莉丝，光耀原罪圣殿的原罪魔女。"
+    },
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "fireMagic",
+        "level": "basic"
+      }
+    ],
+    "spellbook": [
+      "blind"
+    ],
+    "army": [
+      {
+        "min": 12,
+        "max": 16,
+        "creature": "slothAcolyte"
+      },
+      {
+        "min": 4,
+        "max": 6,
+        "creature": "envyMirrorMaiden"
+      }
+    ],
+    "specialty": {
+      "creature": "lustCantatrice"
+    },
+    "images": {
+      "large": "subspace/heroes/hero_witch_lust_large.png",
+      "small": "subspace/heroes/hero_witch_lust_small.png",
+      "specialtySmall": "subspace/creatures/cr_t5_lust_base_small.png",
+      "specialtyLarge": "subspace/creatures/cr_t5_lust_base_large.png"
+    },
+    "battleImage": "astral/h04"
+  },
+  "witchWrath": {
+    "class": "sinWitch",
+    "female": true,
+    "texts": {
+      "name": "暴怒魔女 · 卡米拉",
+      "specialty": {
+        "name": "暴怒统御",
+        "description": "麾下 6 阶暴怒单位速度 +1，攻防随等级按 6 阶兵种特长成长。",
+        "tooltip": "暴怒统御"
+      },
+      "biography": "暴怒魔女 · 卡米拉，光耀原罪圣殿的原罪魔女。"
+    },
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "offence",
+        "level": "basic"
+      }
+    ],
+    "spellbook": [
+      "bloodlust"
+    ],
+    "army": [
+      {
+        "min": 12,
+        "max": 16,
+        "creature": "slothAcolyte"
+      },
+      {
+        "min": 3,
+        "max": 5,
+        "creature": "feastReveler"
+      }
+    ],
+    "specialty": {
+      "creature": "wrathValkyrie"
+    },
+    "images": {
+      "large": "subspace/heroes/hero_witch_wrath_large.png",
+      "small": "subspace/heroes/hero_witch_wrath_small.png",
+      "specialtySmall": "subspace/creatures/cr_t6_wrath_base_small.png",
+      "specialtyLarge": "subspace/creatures/cr_t6_wrath_base_large.png"
+    },
+    "battleImage": "astral/h05"
+  },
+  "witchPride": {
+    "class": "sinWitch",
+    "female": true,
+    "texts": {
+      "name": "傲慢魔女 · 露西菲娅",
+      "specialty": {
+        "name": "傲慢统御",
+        "description": "麾下 7 阶傲慢单位速度 +1，攻防随等级按 7 阶兵种特长成长。",
+        "tooltip": "傲慢统御"
+      },
+      "biography": "傲慢魔女 · 露西菲娅，光耀原罪圣殿的原罪魔女。"
+    },
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "basic"
+      },
+      {
+        "skill": "airMagic",
+        "level": "basic"
+      }
+    ],
+    "spellbook": [
+      "prayer"
+    ],
+    "army": [
+      {
+        "min": 12,
+        "max": 16,
+        "creature": "slothAcolyte"
+      },
+      {
+        "min": 4,
+        "max": 6,
+        "creature": "envyMirrorMaiden"
+      }
+    ],
+    "specialty": {
+      "creature": "morningstarVessel"
+    },
+    "images": {
+      "large": "subspace/heroes/hero_witch_pride_large.png",
+      "small": "subspace/heroes/hero_witch_pride_small.png",
+      "specialtySmall": "subspace/creatures/cr_t7_pride_base_small.png",
+      "specialtyLarge": "subspace/creatures/cr_t7_pride_base_large.png"
+    },
+    "battleImage": "astral/h06"
+  },
+  "archWitchLivia": {
+    "class": "sinWitch",
+    "female": true,
+    "special": true,
+    "texts": {
+      "name": "大罪魔女 · 莉薇娅",
+      "specialty": {
+        "name": "七宗罪统御",
+        "description": "特殊英雄：麾下所有亚空间七宗罪种族单位速度 +3、攻击力 +3、防御力 +3。",
+        "tooltip": "七宗罪统御"
+      },
+      "biography": "大罪魔女 · 莉薇娅，光耀原罪圣殿的原罪魔女。"
+    },
+    "skills": [
+      {
+        "skill": "wisdom",
+        "level": "advanced"
+      },
+      {
+        "skill": "tactics",
+        "level": "basic"
+      }
+    ],
+    "spellbook": [
+      "haste",
+      "slow",
+      "blind"
+    ],
+    "army": [
+      {
+        "min": 20,
+        "max": 25,
+        "creature": "stasisDevotee"
+      },
+      {
+        "min": 8,
+        "max": 10,
+        "creature": "radiantEnvy"
+      },
+      {
+        "min": 2,
+        "max": 3,
+        "creature": "seraphicTemptress"
+      }
+    ],
+    "specialty": {
+      "bonuses": {
+        "sinSpeed": {
+          "type": "STACKS_SPEED",
+          "val": 3,
+          "limiters": [
+            {
+              "type": "FACTION_LIMITER",
+              "parameters": [
+                "subspace"
+              ]
+            }
+          ]
+        },
+        "sinAttack": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "primarySkill.attack",
+          "val": 3,
+          "limiters": [
+            {
+              "type": "FACTION_LIMITER",
+              "parameters": [
+                "subspace"
+              ]
+            }
+          ]
+        },
+        "sinDefence": {
+          "type": "PRIMARY_SKILL",
+          "subtype": "primarySkill.defence",
+          "val": 3,
+          "limiters": [
+            {
+              "type": "FACTION_LIMITER",
+              "parameters": [
+                "subspace"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "images": {
+      "large": "subspace/heroes/hero_arch_witch_livia_large.png",
+      "small": "subspace/heroes/hero_arch_witch_livia_small.png",
+      "specialtySmall": "subspace/creatures/cr_t7_pride_upg_small.png",
+      "specialtyLarge": "subspace/creatures/cr_t7_pride_upg_large.png"
+    },
+    "battleImage": "astral/h07"
+  }
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+*.bak
+*.blend1
+*.zip
+lab*/
+temp*.png
+.DS_Store
+Thumbs.db

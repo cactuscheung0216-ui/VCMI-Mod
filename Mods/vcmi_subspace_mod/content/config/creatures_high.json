@@ -1,0 +1,467 @@
+{
+  "lustCantatrice": {
+    "name": {
+      "singular": "圣咏恋女",
+      "plural": "圣咏恋女"
+    },
+    "faction": "subspace",
+    "level": 5,
+    "upgrades": [
+      "seraphicTemptress"
+    ],
+    "cost": {
+      "gold": 650
+    },
+    "growth": 3,
+    "aiValue": 950,
+    "fightValue": 910,
+    "hitPoints": 45,
+    "attack": 13,
+    "defense": 11,
+    "damage": {
+      "min": 11,
+      "max": 15
+    },
+    "speed": 7,
+    "shots": 12,
+    "abilities": {
+      "shooter": {
+        "type": "SHOOTER"
+      },
+      "mvpHypnotize": {
+        "type": "SPELL_AFTER_ATTACK",
+        "subtype": "spell.hypnotize",
+        "val": 25,
+        "addInfo": 1
+      }
+    },
+    "graphics": {
+      "animation": "astral/u08",
+      "iconSmall": "subspace/creatures/cr_t5_lust_base_small.png",
+      "iconLarge": "subspace/creatures/cr_t5_lust_base_large.png",
+      "map": "astral/u08map",
+      "timeBetweenFidgets": 1.0,
+      "animationTime": {
+        "walk": 1.14,
+        "attack": 1.0,
+        "idle": 10.0
+      },
+      "missile": {
+        "projectile": "PMAGEX.DEF",
+        "attackClimaxFrame": 5,
+        "offset": {
+          "upperX": 20,
+          "upperY": -30,
+          "middleX": 25,
+          "middleY": -15,
+          "lowerX": 20,
+          "lowerY": 0
+        },
+        "frameAngles": [
+          90,
+          80,
+          70,
+          60,
+          50,
+          40,
+          30,
+          20,
+          10,
+          0,
+          -10,
+          -20,
+          -30,
+          -40,
+          -50,
+          -60,
+          -70,
+          -80,
+          -90
+        ]
+      },
+      "mapMask": [
+        "VV",
+        "VA"
+      ]
+    },
+    "sound": {
+      "attack": "MAGEATTK.wav",
+      "defend": "MAGEDFND.wav",
+      "killed": "MAGEKILL.wav",
+      "move": "MAGEMOVE.wav",
+      "shoot": "MAGESHOT.wav",
+      "wince": "MAGEWNCE.wav"
+    },
+    "advMapAmount": {
+      "min": 1,
+      "max": 6
+    },
+    "special": false
+  },
+  "seraphicTemptress": {
+    "name": {
+      "singular": "绯光圣女",
+      "plural": "绯光圣女"
+    },
+    "faction": "subspace",
+    "level": 5,
+    "cost": {
+      "gold": 850
+    },
+    "growth": 3,
+    "aiValue": 1380,
+    "fightValue": 1320,
+    "hitPoints": 55,
+    "attack": 15,
+    "defense": 13,
+    "damage": {
+      "min": 13,
+      "max": 18
+    },
+    "speed": 8,
+    "shots": 16,
+    "abilities": {
+      "shooter": {
+        "type": "SHOOTER"
+      },
+      "noWallPenalty": {
+        "type": "NO_WALL_PENALTY"
+      },
+      "alluringAura": {
+        "type": "MORALE",
+        "val": -1,
+        "propagator": "BATTLE_WIDE",
+        "limiters": [
+          "OPPOSITE_SIDE"
+        ]
+      },
+      "mvpHypnotize": {
+        "type": "SPELL_AFTER_ATTACK",
+        "subtype": "spell.hypnotize",
+        "val": 40,
+        "addInfo": 2
+      }
+    },
+    "graphics": {
+      "animation": "astral/u09",
+      "iconSmall": "subspace/creatures/cr_t5_lust_upg_small.png",
+      "iconLarge": "subspace/creatures/cr_t5_lust_upg_large.png",
+      "map": "astral/u09map",
+      "timeBetweenFidgets": 1.0,
+      "animationTime": {
+        "walk": 1.14,
+        "attack": 1.0,
+        "idle": 10.0
+      },
+      "missile": {
+        "projectile": "PMAGEX.DEF",
+        "attackClimaxFrame": 5,
+        "offset": {
+          "upperX": 20,
+          "upperY": -30,
+          "middleX": 25,
+          "middleY": -15,
+          "lowerX": 20,
+          "lowerY": 0
+        },
+        "frameAngles": [
+          90,
+          80,
+          70,
+          60,
+          50,
+          40,
+          30,
+          20,
+          10,
+          0,
+          -10,
+          -20,
+          -30,
+          -40,
+          -50,
+          -60,
+          -70,
+          -80,
+          -90
+        ]
+      },
+      "mapMask": [
+        "VV",
+        "VA"
+      ]
+    },
+    "sound": {
+      "attack": "AMAGATTK.wav",
+      "defend": "AMAGDFND.wav",
+      "killed": "AMAGKILL.wav",
+      "move": "AMAGMOVE.wav",
+      "shoot": "AMAGSHOT.wav",
+      "wince": "AMAGWNCE.wav"
+    },
+    "advMapAmount": {
+      "min": 1,
+      "max": 6
+    },
+    "special": false
+  },
+  "wrathValkyrie": {
+    "name": {
+      "singular": "炽焰女武神",
+      "plural": "炽焰女武神"
+    },
+    "faction": "subspace",
+    "level": 6,
+    "upgrades": [
+      "judgmentValkyrie"
+    ],
+    "cost": {
+      "gold": 1250
+    },
+    "growth": 2,
+    "aiValue": 1850,
+    "fightValue": 1780,
+    "hitPoints": 100,
+    "attack": 17,
+    "defense": 13,
+    "damage": {
+      "min": 18,
+      "max": 26
+    },
+    "speed": 8,
+    "abilities": {
+      "extraRetaliation": {
+        "type": "ADDITIONAL_RETALIATION",
+        "val": 1
+      }
+    },
+    "graphics": {
+      "animation": "astral/u10",
+      "iconSmall": "subspace/creatures/cr_t6_wrath_base_small.png",
+      "iconLarge": "subspace/creatures/cr_t6_wrath_base_large.png",
+      "map": "astral/u10map",
+      "timeBetweenFidgets": 1.0,
+      "animationTime": {
+        "walk": 1.14,
+        "attack": 1.0,
+        "idle": 10.0
+      },
+      "mapMask": [
+        "VV",
+        "VA"
+      ]
+    },
+    "sound": {
+      "attack": "EFRTATTK.wav",
+      "defend": "EFRTDFND.wav",
+      "killed": "EFRTKILL.wav",
+      "move": "EFRTMOVE.wav",
+      "wince": "EFRTWNCE.wav"
+    },
+    "advMapAmount": {
+      "min": 1,
+      "max": 4
+    },
+    "special": false
+  },
+  "judgmentValkyrie": {
+    "name": {
+      "singular": "圣裁炎姬",
+      "plural": "圣裁炎姬"
+    },
+    "faction": "subspace",
+    "level": 6,
+    "cost": {
+      "gold": 1600,
+      "sulfur": 1
+    },
+    "growth": 2,
+    "aiValue": 2550,
+    "fightValue": 2450,
+    "hitPoints": 120,
+    "attack": 20,
+    "defense": 15,
+    "damage": {
+      "min": 22,
+      "max": 32
+    },
+    "speed": 10,
+    "abilities": {
+      "unlimitedRetaliation": {
+        "type": "UNLIMITED_RETALIATIONS"
+      },
+      "flameArmorBreak": {
+        "type": "ENEMY_DEFENCE_REDUCTION",
+        "val": 20
+      }
+    },
+    "graphics": {
+      "animation": "astral/u11",
+      "iconSmall": "subspace/creatures/cr_t6_wrath_upg_small.png",
+      "iconLarge": "subspace/creatures/cr_t6_wrath_upg_large.png",
+      "map": "astral/u11map",
+      "timeBetweenFidgets": 1.0,
+      "animationTime": {
+        "walk": 1.14,
+        "attack": 1.0,
+        "idle": 10.0
+      },
+      "mapMask": [
+        "VV",
+        "VA"
+      ]
+    },
+    "sound": {
+      "attack": "ESULATTK.wav",
+      "defend": "ESULDFND.wav",
+      "killed": "ESULKILL.wav",
+      "move": "ESULMOVE.wav",
+      "shoot": "ESULSHOT.wav",
+      "wince": "ESULWNCE.wav"
+    },
+    "advMapAmount": {
+      "min": 1,
+      "max": 4
+    },
+    "special": false
+  },
+  "morningstarVessel": {
+    "name": {
+      "singular": "晨星圣女",
+      "plural": "晨星圣女"
+    },
+    "faction": "subspace",
+    "level": 7,
+    "upgrades": [
+      "sovereignOfPride"
+    ],
+    "doubleWide": true,
+    "cost": {
+      "gold": 3500,
+      "mercury": 1
+    },
+    "growth": 1,
+    "aiValue": 4800,
+    "fightValue": 4600,
+    "hitPoints": 250,
+    "attack": 26,
+    "defense": 26,
+    "damage": {
+      "min": 25,
+      "max": 35
+    },
+    "speed": 9,
+    "abilities": {
+      "flying": {
+        "type": "FLYING"
+      },
+      "mindImmunity": {
+        "type": "MIND_IMMUNITY"
+      },
+      "prideCrit": {
+        "type": "DOUBLE_DAMAGE_CHANCE",
+        "val": 20
+      },
+      "mvpBanishStare": {
+        "type": "DEATH_STARE",
+        "val": 5
+      }
+    },
+    "graphics": {
+      "animation": "astral/u12",
+      "iconSmall": "subspace/creatures/cr_t7_pride_base_small.png",
+      "iconLarge": "subspace/creatures/cr_t7_pride_base_large.png",
+      "map": "astral/u12map",
+      "timeBetweenFidgets": 1.0,
+      "animationTime": {
+        "walk": 1.35,
+        "attack": 1.0,
+        "idle": 10.0
+      },
+      "mapMask": [
+        "VV",
+        "VA"
+      ]
+    },
+    "sound": {
+      "attack": "ANGLATTK.wav",
+      "defend": "ANGLDFND.wav",
+      "killed": "ANGLKILL.wav",
+      "move": "ANGLMOVE.wav",
+      "wince": "ANGLWNCE.wav"
+    },
+    "advMapAmount": {
+      "min": 1,
+      "max": 2
+    },
+    "special": false
+  },
+  "sovereignOfPride": {
+    "name": {
+      "singular": "晨星女皇",
+      "plural": "晨星女皇"
+    },
+    "faction": "subspace",
+    "level": 7,
+    "doubleWide": true,
+    "cost": {
+      "gold": 4800,
+      "mercury": 2
+    },
+    "growth": 1,
+    "aiValue": 6900,
+    "fightValue": 6600,
+    "hitPoints": 300,
+    "attack": 30,
+    "defense": 30,
+    "damage": {
+      "min": 30,
+      "max": 40
+    },
+    "speed": 11,
+    "abilities": {
+      "flying": {
+        "type": "FLYING"
+      },
+      "mindImmunity": {
+        "type": "MIND_IMMUNITY"
+      },
+      "prideCrit": {
+        "type": "DOUBLE_DAMAGE_CHANCE",
+        "val": 25
+      },
+      "mvpBanishStare": {
+        "type": "DEATH_STARE",
+        "val": 8
+      }
+    },
+    "graphics": {
+      "animation": "astral/u13",
+      "iconSmall": "subspace/creatures/cr_t7_pride_upg_small.png",
+      "iconLarge": "subspace/creatures/cr_t7_pride_upg_large.png",
+      "map": "astral/u13map",
+      "timeBetweenFidgets": 1.0,
+      "animationTime": {
+        "walk": 1.35,
+        "attack": 1.0,
+        "idle": 10.0
+      },
+      "mapMask": [
+        "VV",
+        "VA"
+      ]
+    },
+    "sound": {
+      "attack": "AAGLATTK.wav",
+      "defend": "AAGLDFND.wav",
+      "killed": "AAGLKILL.wav",
+      "move": "AAGLMOVE.wav",
+      "wince": "AAGLWNCE.wav"
+    },
+    "advMapAmount": {
+      "min": 1,
+      "max": 2
+    },
+    "special": false
+  }
+}

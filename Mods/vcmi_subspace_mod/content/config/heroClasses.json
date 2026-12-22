@@ -1,0 +1,124 @@
+{
+  "sinLord": {
+    "name": "原罪领主 (Sin Lord)",
+    "faction": "subspace",
+    "affinity": "might",
+    "commander": "zealot",
+    "defaultTavern": 5,
+    "tavern": {
+      "subspace": 8
+    },
+    "secondarySkills": {
+      "offence": 8,
+      "tactics": 8,
+      "leadership": 6,
+      "estates": 6,
+      "armorer": 5,
+      "logistics": 6,
+      "wisdom": 4,
+      "airMagic": 4
+    },
+    "animation": {
+      "battle": {
+        "male": "astral/h07",
+        "female": "astral/h07"
+      }
+    },
+    "mapObject": {
+      "templates": {
+        "default": {
+          "animation": "astral/h07map",
+          "editorAnimation": "astral/h07map",
+          "mask": [
+            "VVV",
+            "VAV"
+          ],
+          "visitableFrom": [
+            "+++",
+            "+-+",
+            "+++"
+          ]
+        }
+      }
+    },
+    "primarySkills": {
+      "attack": 3,
+      "defence": 1,
+      "spellpower": 1,
+      "knowledge": 1
+    },
+    "lowLevelChance": {
+      "attack": 45,
+      "defence": 25,
+      "spellpower": 15,
+      "knowledge": 15
+    },
+    "highLevelChance": {
+      "attack": 35,
+      "defence": 25,
+      "spellpower": 20,
+      "knowledge": 20
+    }
+  },
+  "sinWitch": {
+    "name": "原罪魔女 / 女巫 (Sin Witch)",
+    "faction": "subspace",
+    "affinity": "magic",
+    "commander": "zealot",
+    "defaultTavern": 5,
+    "tavern": {
+      "subspace": 8
+    },
+    "secondarySkills": {
+      "wisdom": 10,
+      "airMagic": 8,
+      "fireMagic": 7,
+      "mysticism": 6,
+      "intelligence": 7,
+      "sorcery": 6,
+      "scholar": 5,
+      "tactics": 3
+    },
+    "animation": {
+      "battle": {
+        "male": "astral/h00",
+        "female": "astral/h00"
+      }
+    },
+    "mapObject": {
+      "templates": {
+        "default": {
+          "animation": "astral/h00map",
+          "editorAnimation": "astral/h00map",
+          "mask": [
+            "VVV",
+            "VAV"
+          ],
+          "visitableFrom": [
+            "+++",
+            "+-+",
+            "+++"
+          ]
+        }
+      }
+    },
+    "primarySkills": {
+      "attack": 1,
+      "defence": 0,
+      "spellpower": 2,
+      "knowledge": 3
+    },
+    "lowLevelChance": {
+      "attack": 15,
+      "defence": 15,
+      "spellpower": 35,
+      "knowledge": 35
+    },
+    "highLevelChance": {
+      "attack": 20,
+      "defence": 20,
+      "spellpower": 30,
+      "knowledge": 30
+    }
+  }
+}
