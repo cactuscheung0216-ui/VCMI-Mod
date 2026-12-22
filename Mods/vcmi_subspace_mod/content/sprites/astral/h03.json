@@ -1,0 +1,73 @@
+{
+ "basepath": "astral/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "h03/1.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 0
+  },
+  {
+   "group": 1,
+   "frames": [
+    "h03/2.png",
+    "h03/3.png",
+    "h03/4.png",
+    "h03/5.png",
+    "h03/6.png",
+    "h03/7.png",
+    "h03/8.png",
+    "h03/9.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 0
+  },
+  {
+   "group": 2,
+   "frames": [
+    "h03/10.png",
+    "h03/11.png",
+    "h03/12.png",
+    "h03/13.png",
+    "h03/14.png",
+    "h03/15.png",
+    "h03/16.png",
+    "h03/17.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 0
+  },
+  {
+   "group": 3,
+   "frames": [
+    "h03/18.png",
+    "h03/19.png",
+    "h03/20.png",
+    "h03/21.png",
+    "h03/22.png",
+    "h03/23.png",
+    "h03/24.png",
+    "h03/25.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 0
+  },
+  {
+   "group": 4,
+   "frames": [
+    "h03/26.png",
+    "h03/27.png",
+    "h03/28.png",
+    "h03/29.png",
+    "h03/30.png",
+    "h03/31.png",
+    "h03/32.png",
+    "h03/33.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 0
+  }
+ ]
+}

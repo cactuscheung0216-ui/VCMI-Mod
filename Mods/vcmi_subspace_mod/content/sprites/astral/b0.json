@@ -1,0 +1,16 @@
+{
+ "basepath": "astral/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "town/b00.png",
+    "town/b01.png",
+    "town/b02.png",
+    "town/b03.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 0
+  }
+ ]
+}

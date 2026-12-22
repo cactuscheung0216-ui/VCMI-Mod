@@ -1,0 +1,201 @@
+{
+ "basepath": "astral/",
+ "sequences": [
+  {
+   "group": 2,
+   "frames": [
+    "u07/1.png",
+    "u07/2.png",
+    "u07/3.png",
+    "u07/4.png",
+    "u07/5.png",
+    "u07/6.png",
+    "u07/7.png",
+    "u07/8.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 1,
+   "frames": [
+    "u07/9.png",
+    "u07/10.png",
+    "u07/11.png",
+    "u07/12.png",
+    "u07/13.png",
+    "u07/14.png",
+    "u07/15.png",
+    "u07/16.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 0,
+   "frames": [
+    "u07/17.png",
+    "u07/18.png",
+    "u07/19.png",
+    "u07/20.png",
+    "u07/21.png",
+    "u07/22.png",
+    "u07/23.png",
+    "u07/24.png",
+    "u07/25.png",
+    "u07/26.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 3,
+   "frames": [
+    "u07/27.png",
+    "u07/28.png",
+    "u07/29.png",
+    "u07/30.png",
+    "u07/31.png",
+    "u07/32.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 4,
+   "frames": [
+    "u07/33.png",
+    "u07/34.png",
+    "u07/35.png",
+    "u07/36.png",
+    "u07/37.png",
+    "u07/38.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 5,
+   "frames": [
+    "u07/39.png",
+    "u07/40.png",
+    "u07/41.png",
+    "u07/42.png",
+    "u07/43.png",
+    "u07/44.png",
+    "u07/45.png",
+    "u07/46.png",
+    "u07/47.png",
+    "u07/48.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 7,
+   "frames": [
+    "u07/49.png",
+    "u07/50.png",
+    "u07/51.png",
+    "u07/52.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 8,
+   "frames": [
+    "u07/53.png",
+    "u07/54.png",
+    "u07/55.png",
+    "u07/56.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 11,
+   "frames": [
+    "u07/57.png",
+    "u07/58.png",
+    "u07/59.png",
+    "u07/60.png",
+    "u07/61.png",
+    "u07/62.png",
+    "u07/63.png",
+    "u07/64.png",
+    "u07/65.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 12,
+   "frames": [
+    "u07/66.png",
+    "u07/67.png",
+    "u07/68.png",
+    "u07/69.png",
+    "u07/70.png",
+    "u07/71.png",
+    "u07/72.png",
+    "u07/73.png",
+    "u07/74.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 13,
+   "frames": [
+    "u07/75.png",
+    "u07/76.png",
+    "u07/77.png",
+    "u07/78.png",
+    "u07/79.png",
+    "u07/80.png",
+    "u07/81.png",
+    "u07/82.png",
+    "u07/83.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 18,
+   "frames": [
+    "u07/84.png",
+    "u07/85.png",
+    "u07/86.png",
+    "u07/87.png",
+    "u07/88.png",
+    "u07/89.png",
+    "u07/90.png",
+    "u07/91.png",
+    "u07/92.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 20,
+   "frames": [
+    "u07/m20_00.png",
+    "u07/m20_01.png",
+    "u07/m20_02.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 21,
+   "frames": [
+    "u07/m21_00.png",
+    "u07/m21_01.png",
+    "u07/m21_02.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  }
+ ]
+}

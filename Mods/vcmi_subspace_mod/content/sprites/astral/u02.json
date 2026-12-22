@@ -1,0 +1,252 @@
+{
+ "basepath": "astral/",
+ "sequences": [
+  {
+   "group": 2,
+   "frames": [
+    "u02/1.png",
+    "u02/2.png",
+    "u02/3.png",
+    "u02/4.png",
+    "u02/5.png",
+    "u02/6.png",
+    "u02/7.png",
+    "u02/8.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 1,
+   "frames": [
+    "u02/9.png",
+    "u02/10.png",
+    "u02/11.png",
+    "u02/12.png",
+    "u02/13.png",
+    "u02/14.png",
+    "u02/15.png",
+    "u02/16.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 0,
+   "frames": [
+    "u02/17.png",
+    "u02/18.png",
+    "u02/19.png",
+    "u02/20.png",
+    "u02/21.png",
+    "u02/22.png",
+    "u02/23.png",
+    "u02/24.png",
+    "u02/25.png",
+    "u02/26.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 3,
+   "frames": [
+    "u02/27.png",
+    "u02/28.png",
+    "u02/29.png",
+    "u02/30.png",
+    "u02/31.png",
+    "u02/32.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 4,
+   "frames": [
+    "u02/33.png",
+    "u02/34.png",
+    "u02/35.png",
+    "u02/36.png",
+    "u02/37.png",
+    "u02/38.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 5,
+   "frames": [
+    "u02/39.png",
+    "u02/40.png",
+    "u02/41.png",
+    "u02/42.png",
+    "u02/43.png",
+    "u02/44.png",
+    "u02/45.png",
+    "u02/46.png",
+    "u02/47.png",
+    "u02/48.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 7,
+   "frames": [
+    "u02/49.png",
+    "u02/50.png",
+    "u02/51.png",
+    "u02/52.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 8,
+   "frames": [
+    "u02/53.png",
+    "u02/54.png",
+    "u02/55.png",
+    "u02/56.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 11,
+   "frames": [
+    "u02/57.png",
+    "u02/58.png",
+    "u02/59.png",
+    "u02/60.png",
+    "u02/61.png",
+    "u02/62.png",
+    "u02/63.png",
+    "u02/64.png",
+    "u02/65.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 12,
+   "frames": [
+    "u02/66.png",
+    "u02/67.png",
+    "u02/68.png",
+    "u02/69.png",
+    "u02/70.png",
+    "u02/71.png",
+    "u02/72.png",
+    "u02/73.png",
+    "u02/74.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 13,
+   "frames": [
+    "u02/75.png",
+    "u02/76.png",
+    "u02/77.png",
+    "u02/78.png",
+    "u02/79.png",
+    "u02/80.png",
+    "u02/81.png",
+    "u02/82.png",
+    "u02/83.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 14,
+   "frames": [
+    "u02/84.png",
+    "u02/85.png",
+    "u02/86.png",
+    "u02/87.png",
+    "u02/88.png",
+    "u02/89.png",
+    "u02/90.png",
+    "u02/91.png",
+    "u02/92.png",
+    "u02/93.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 15,
+   "frames": [
+    "u02/94.png",
+    "u02/95.png",
+    "u02/96.png",
+    "u02/97.png",
+    "u02/98.png",
+    "u02/99.png",
+    "u02/100.png",
+    "u02/101.png",
+    "u02/102.png",
+    "u02/103.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 16,
+   "frames": [
+    "u02/104.png",
+    "u02/105.png",
+    "u02/106.png",
+    "u02/107.png",
+    "u02/108.png",
+    "u02/109.png",
+    "u02/110.png",
+    "u02/111.png",
+    "u02/112.png",
+    "u02/113.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 18,
+   "frames": [
+    "u02/114.png",
+    "u02/115.png",
+    "u02/116.png",
+    "u02/117.png",
+    "u02/118.png",
+    "u02/119.png",
+    "u02/120.png",
+    "u02/121.png",
+    "u02/122.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 20,
+   "frames": [
+    "u02/m20_00.png",
+    "u02/m20_01.png",
+    "u02/m20_02.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  },
+  {
+   "group": 21,
+   "frames": [
+    "u02/m21_00.png",
+    "u02/m21_01.png",
+    "u02/m21_02.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 1
+  }
+ ]
+}

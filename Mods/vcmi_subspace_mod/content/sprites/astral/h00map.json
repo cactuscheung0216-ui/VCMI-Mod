@@ -1,0 +1,120 @@
+{
+ "basepath": "astral/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "h00/map0_0.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 0
+  },
+  {
+   "group": 1,
+   "frames": [
+    "h00/map1_0.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 0
+  },
+  {
+   "group": 2,
+   "frames": [
+    "h00/map2_0.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 0
+  },
+  {
+   "group": 3,
+   "frames": [
+    "h00/map3_0.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 0
+  },
+  {
+   "group": 4,
+   "frames": [
+    "h00/map4_0.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 0
+  },
+  {
+   "group": 5,
+   "frames": [
+    "h00/map5_0.png",
+    "h00/map5_1.png",
+    "h00/map5_2.png",
+    "h00/map5_3.png",
+    "h00/map5_4.png",
+    "h00/map5_5.png",
+    "h00/map5_6.png",
+    "h00/map5_7.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 0
+  },
+  {
+   "group": 6,
+   "frames": [
+    "h00/map6_0.png",
+    "h00/map6_1.png",
+    "h00/map6_2.png",
+    "h00/map6_3.png",
+    "h00/map6_4.png",
+    "h00/map6_5.png",
+    "h00/map6_6.png",
+    "h00/map6_7.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 0
+  },
+  {
+   "group": 7,
+   "frames": [
+    "h00/map7_0.png",
+    "h00/map7_1.png",
+    "h00/map7_2.png",
+    "h00/map7_3.png",
+    "h00/map7_4.png",
+    "h00/map7_5.png",
+    "h00/map7_6.png",
+    "h00/map7_7.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 0
+  },
+  {
+   "group": 8,
+   "frames": [
+    "h00/map8_0.png",
+    "h00/map8_1.png",
+    "h00/map8_2.png",
+    "h00/map8_3.png",
+    "h00/map8_4.png",
+    "h00/map8_5.png",
+    "h00/map8_6.png",
+    "h00/map8_7.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 0
+  },
+  {
+   "group": 9,
+   "frames": [
+    "h00/map9_0.png",
+    "h00/map9_1.png",
+    "h00/map9_2.png",
+    "h00/map9_3.png",
+    "h00/map9_4.png",
+    "h00/map9_5.png",
+    "h00/map9_6.png",
+    "h00/map9_7.png"
+   ],
+   "generateShadow": 0,
+   "generateOverlay": 0
+  }
+ ]
+}
